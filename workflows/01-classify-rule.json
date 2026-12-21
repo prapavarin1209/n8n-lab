@@ -1,6 +1,6 @@
 [
   {
-    "updatedAt": "2026-12-21T01:52:05.949Z",
+    "updatedAt": "2026-12-21T02:08:39.536Z",
     "createdAt": "2026-12-21T01:49:41.193Z",
     "id": "HGOi8RR95itIXr2o",
     "name": "01-classify-rule",
@@ -60,9 +60,18 @@
                   "type": "string",
                   "operation": "contains"
                 }
+              },
+              {
+                "id": "1e021147-1bd1-4375-938c-b8a7db7469a4",
+                "leftValue": "={{ $json.message }}",
+                "rightValue": "ขาด",
+                "operator": {
+                  "type": "string",
+                  "operation": "contains"
+                }
               }
             ],
-            "combinator": "and"
+            "combinator": "or"
           },
           "options": {}
         },
@@ -81,7 +90,7 @@
             "assignments": [
               {
                 "id": "fe7420b4-7300-4fab-abe6-754837f1e383",
-                "name": "category",
+                "name": "ผ้าขาด",
                 "value": "ร้องเรียน",
                 "type": "string"
               }
@@ -172,9 +181,9 @@
     "meta": null,
     "nodeGroups": [],
     "pinData": {},
-    "versionId": "218f17e0-c772-472a-9950-af3335a0b041",
+    "versionId": "c77b10ef-be46-4ea7-88d4-48946a84ef78",
     "activeVersionId": null,
-    "versionCounter": 22,
+    "versionCounter": 34,
     "triggerCount": 0,
     "sourceWorkflowId": null,
     "tags": [],
